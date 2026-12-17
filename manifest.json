@@ -1,0 +1,14 @@
+{
+  "name": "Smart Student AI",
+  "short_name": "Smart Student",
+  "description": "YOUR SMART LEARNING COMPANION - lessons, quizzes and a study planner in Arabic and English.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#fff7fa",
+  "theme_color": "#f7c9d6",
+  "icons": [
+    { "src": "icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
